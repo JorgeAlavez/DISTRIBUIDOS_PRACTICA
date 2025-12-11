@@ -1,0 +1,2 @@
+# DISTRIBUIDOS_PRACTICA
+hola xd
